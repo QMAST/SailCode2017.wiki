@@ -1,4 +1,3 @@
-# Cross Device Communication
 #### for the 2017-2018 QMAST Boat System
 ## Introduction
 The 2017-2018 boat introduces the use of a Raspberry Pi 3 B ("RPi") for increased processing capability for more complex navigation control. However, the onboard Arduino Mega ("Mega") board has been retained for its many IO pins and flexibility.
